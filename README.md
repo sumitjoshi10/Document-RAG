@@ -145,6 +145,16 @@ Example request:
   "query": "What is this document about?"
 }
 ```
+
+## 📸 App Demo
+Users can upload documents through the web app and instantly receive answers related to the uploaded documents.
+
+![App Demo](snapshot/image.png)
+
+
+🌐 Live Demo:  
+👉 [RAG Document Q/A Tool](https://document-rag-01.streamlit.app/)  
+
 ---
 
 ## 🧠 Recommended Enhancements
