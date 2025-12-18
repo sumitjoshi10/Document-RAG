@@ -153,7 +153,7 @@ Users can upload documents through the web app and instantly receive answers rel
 
 
 🌐 Live Demo:  
-👉 [RAG Document Q/A Tool]([https://document-rag-01.streamlit.app/]) 
+👉 [RAG Document Q/A Tool](https://document-rag-01.streamlit.app/)  
 
 ---
 
